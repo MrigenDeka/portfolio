@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+  line-height: 1.6;
+  margin: 0 20px;
+}
+.heading{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.heading button{
+  background-color: rgb(183, 244, 244);
+  border: none;
+  border-radius: 10px;
+  height: 3%;
+  max-width: 30%;
+  min-width: 10px;
+  position: absolute;
+  left: 8%;
+}
+.heading button a{
+  color: #0f0f0f;
+  text-decoration: none;
+  padding: 8px 8px;
+  height: 100%;
+  width: 100%;
+}
+.heading button:hover{
+  cursor: pointer;
+  background-color: aliceblue;
+}
+h2 {
+  /* text-align: center; */
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+  color: #00adb5;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+/* Certificates */
+.certificate-slider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  /* overflow-x: auto; */
+  scroll-behavior: smooth;
+  min-height: 400px;
+}
+.certificate {
+  min-width: 200px;
+  max-width: 320px;
+  height: 250px;
+  background: #1c1c1c;
+  border: 2px solid #00adb5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+.certificate a{
+  height: 100%;
+  width: 100%;
+}
+.certificate img{
+  height: 100%;
+  width: 100%;
+  border-radius: 15px;
+}
+.certificate:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .certificate-slider{
+    flex-direction: column;
+  }
+}
