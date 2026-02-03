@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link rel= "stylesheet" href= "https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css" >
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style3d.css">
+  <link rel="stylesheet" href="skills.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="top" id="floatTop">
+     <button id="toTop">
+      <!-- <i class="fa-solid fa-greater-than"></i> -->
+      <i class="las la-chevron-up"></i>
+    </button>
+  </div>
+
+  <!-- HEAD -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#qualifications">Qualifications</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <!-- <li><a href="#projects">Projects</a></li> -->
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://www.linkedin.com/in/mrigen-deka01/"><i class="fa-brands fa-linkedin-in"></i></a></li>
+        <!-- <li>
+          <div class="toggle-btn">
+            <input type="checkbox" id="checkbox">
+            <label for="checkbox" class="toggle-label">
+              <span class="toggle-ball"></span>
+            </label>
+          </div>
+        </li> -->
+      </ul>
+      <div class="menu-toggle">&#9776;</div>
+    </nav>
+    <hr class="lineAnimation">
+    <div class="navSlide">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#qualifications">Qualifications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <!-- <li><a href="#projects">Projects</a></li> -->
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://www.linkedin.com/in/mrigen-deka01/"><i class="fa-brands fa-linkedin-in"></i></a></li>
+    </div>
+  </header>
+  
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero" class="hero">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <div class="hero-content">
+      <h1 class="animate-text">Hi, I'm <span>Mrigen Deka</span></h1>
+      <h2 class="animate-text roleText">An AI/ML Developer & Engineer</h2>
+      <p>Building modern web apps with creativity and performance.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+    <div class="hero-img">
+      <img src="./public/images/profilePic.jpg" alt="Profile">
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <div class="aboutPart1">
+      <h2 class="smallHead">Who am I ?</h2>
+      <h1 class="leftShift">An inspiring headline about Me.</h1>
+      <a href="./public/images/computer_science_resume_template_diamond.png" target="_blank"><button class="btn">View CV</button></a>
+      <a href="./public/images/computer_science_resume_template_diamond.png" download><button class="btn">Download CV</button></a>
+    </div>
+    <div class="aboutPart2">
+      <p class="upShift">Welcome to my data-driven space! I'm Mrigen Deka, a passionate Data Science student on a mission to transform raw data into impactful, intelligent solutions. From initial data analysis to building predictive models , I thrive on bringing an analytical approach and practical insights to every project</p>
+    </div>
+  </section>
+
+  <!-- ===== MY EDUCATION ===== -->
+  <section id="qualifications" class="qualifications">
+    <h2 class="smallHead">Where I Learned ?</h2>
+    <h2>My Education</h2>
+    <div class="qualityBody "> <!--downShift-->
+      <div class="qualifyPart qualifyPart1">
+        <div class="qualify ug rightShift">
+          <i class="las la-graduation-cap edu"></i>
+          <div class="qualifyDetails">
+            <div class="qualifyIcon">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h4>B.Tech in CSE</h4>
+            <p>The Assam Kaziranga University</p>
+            <h5>2022-2026 (expected) <br>CGPA - 8.54 </h5>
+          </div>
+        </div>
+        <div class="qualify school rightShift">
+          <i class="las la-school edu"></i>
+          <div class="qualifyDetails">
+            <div class="qualifyIcon">
+              <i class="fa-solid fa-book"></i>
+            </div>
+            <h4>Secondary School</h4>
+            <p>Nalanda Public School</p>
+            <h5>2019 (90%)</h5>
+          </div>
+        </div>
+      </div>
+      <div class="qualifyPart qualifyPart2">
+        <div class="qualify hs leftShift">
+          <div class="qualifyDetails">
+            <div class="qualifyIcon">
+              <i class="fa-solid fa-building-columns"></i>
+            </div>
+            <h4>Higher Secondary</h4>
+            <p>Spectrum Gurukul</p>
+            <h5>2019-2021 (92%)</h5>
+          </div>
+          <i class="las la-school edu"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills">
+    <h2 class="smallHead lightmood-text">What I'm Good At ?</h2>
+    <h2>Skills</h2>
+    <div class="skills-container">
+      <!-- <div class="skill"><span>HTML</span><div class="progress"><div style="width:90%"></div></div></div>
+      <div class="skill"><span>CSS</span><div class="progress"><div style="width:85%"></div></div></div>
+      <div class="skill"><span>JavaScript</span><div class="progress"><div style="width:80%"></div></div></div>
+      <div class="skill"><span>React</span><div class="progress"><div style="width:75%"></div></div></div> -->
+      <!-- <img src="./public/images/skillsChart.png" alt="" class="upShift"> -->
+       <div id="stack-container">
+        <div class="skill-card">
+            <div class="text-content"><b>LANGUAGE - </b> Python, SQL</div>
+            <div class="icon-box">
+                <!-- <svg viewBox="0 0 24 24"><path d="M11 4h2v12h-2zM12 18.5l4-4h-8z"/></svg> -->
+                <i class="las la-language"></i>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="text-content"><b>Frameworks - </b> TensorFlow, Scikit-learn</div>
+            <div class="icon-box">
+                <!-- <svg viewBox="0 0 24 24"><path d="M15 11V9h-6v2H5v2h4v2h6v-2h4v-2h-4z"/></svg> -->
+                 <i class="fa-brands fa-phoenix-framework"></i>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="text-content"><b>Tools - </b> Power BI, Excel</div>
+            <div class="icon-box">
+                <!-- <svg viewBox="0 0 24 24"><path d="M12 5V1l5 5-5 5V7c-3.3 0-6 2.7-6 6s2.7 6 6 6 6-2.7 6-6h2c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8z"/></svg> -->
+                 <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="text-content"><b>Databases - </b> MySQL, PostgreSQL</div>
+            <div class="icon-box">
+                <!-- <svg viewBox="0 0 24 24"><path d="M17 11v2h2v-2h-2zm-2-2v2h2V9h-2zm-2-2v2h2V7h-2zm-2-2v2h2V5h-2zM7 11h2v2H7v-2zm-2-2h2V9H5v2zm-2-2h2v2H3V7zm11-2h2v2h-2V5z"/></svg> -->
+                 <i class="fa-solid fa-database"></i>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="text-content"><b>Libraries - </b> Pandas, NumPy, Matplotlib</div>
+            <div class="icon-box">
+                <!-- <svg viewBox="0 0 24 24"><path d="M11 4h2v12h-2zM12 18.5l4-4h-8z"/></svg> -->
+                 <i class="lab la-python"></i>
+            </div>
+        </div>
+        <div class="skill-card">
+            <div class="text-content"><b>Methodologies - </b> Machine Learning, Feature Engineering, Deployment, Communication, Problem-Solving, Optimization</div>
+            <div class="icon-box">
+                <!-- <svg viewBox="0 0 24 24"><path d="M11 4h2v12h-2zM12 18.5l4-4h-8z"/></svg> -->
+                 <i class="fa-solid fa-user-tie"></i>
+            </div>
+        </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects">
+    <h2 class="smallHead">What I did ?</h2>
+    <h2>Projects</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <a href="https://github.com/MrigenDeka04/English-Handwritten-Character-Recognition" target="_blank"><img src="./public/images/HandWrittingPic.png" alt=""></a>
+        <h3>English Handwritten Character Recognition</h3>
+        <p>A deep learning–powered application for recognizing English handwritten characters (A–Z) and (0-1).</p>
+      </div>
+      <div class="project-card">
+        <a href="https://github.com/MrigenDeka04/Customer-Churn-Prediction" target="_blank"><img src="./public/images/ChurnPredictionPic.png" alt=""></a>
+        <h3>Customer-Churn-Prediction</h3>
+        <p>predicting customer churn in the telecom industry.</p>
+      </div>
+      <div class="project-card">
+        <a href="https://github.com/MrigenDeka04/Employee-Salary-Prediction" target="_blank"><img src="./public/images/SalaryPredictionPic.png" alt=""></a>
+        <h3>Employee Salary Prediction</h3>
+        <p>A machine learning-based salary prediction web-app to detect the income of an Employee.</p>
+      </div>
+      <div class="project-card">
+        <a href="https://github.com/MrigenDeka04/Employee-Salary-Prediction" target="_blank"><img src="./public/images/SalaryPredictionPic.png" alt=""></a>
+        <h3>Employee Salary Prediction</h3>
+        <p>A machine learning-based salary prediction web-app to detect the income of an Employee.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <h2 class="smallHead lightmood-text">How can you communicate ?</h2>
+    <h2>Contact Me</h2>
+    <form name="submit-to-google-sheet">
+      <div class="inputs">
+        <input type="text" name="Name" placeholder="Your Name" required>
+        <input type="email" name="Email" placeholder="Your Email" required>
+      </div>
+      <textarea name="Message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <span id="msg"></span>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2025 Mrigen Deka. All Rights Reserved.</p>
+  </footer>
+
+
+  <!-- <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbzBZwose19qn69idEWHKzZlllt7Ny_aJU-HIo9VGsWvVeShlIB67JJRIW_X38t3bUOhvw/exec'; 
+        const form = document.forms['submit-to-google-sheet'];
+        const msg = document.getElementById("msg");
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+                .then(res => res.text())
+                .then(text => {
+                    if (text.includes("Success")) {
+                        msg.innerHTML = "Message Sent Successfully!";
+                    } else {
+                        msg.innerHTML = "Error sending message!";
+                    }
+                    setTimeout(() => msg.innerHTML = "", 5000);
+                    // form.reset();
+                })
+                .catch(error => {
+                    console.error('Error!', error.message);
+                    msg.innerHTML = "Error sending message!";
+                });
+        });
+    </script> -->
+
+
+
+
+
+
+  <!-- <script>
+    const revealElements = document.querySelectorAll('.reveal-text');
+
+    const revealOnScroll = () => {
+      for (let el of revealElements) {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          el.classList.add('show');
+        }
+      }
+    };
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll(); // trigger once at start
+  </script> -->
+
+
+  <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbzBZwose19qn69idEWHKzZlllt7Ny_aJU-HIo9VGsWvVeShlIB67JJRIW_X38t3bUOhvw/exec'; // Replace with the deployed URL
+        const form = document.forms['submit-to-google-sheet'];
+        const msg = document.getElementById("msg");
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            msg.innerHTML = "Sending message...";
+
+            fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+                .then(res => res.text())
+                .then(text => {
+                    if (text.includes("Success")) {
+                        msg.innerHTML = "Message Sent Successfully!";
+                    } else {
+                        msg.innerHTML = "Error sending message!";
+                    }
+                    setTimeout(() => msg.innerHTML = "", 5000);
+                    form.reset();
+                })
+                .catch(error => {
+                    console.error('Error!', error.message);
+                    msg.innerHTML = "Error sending message!";
+                });
+        });
+    </script>
+
+
+    
+
+
+
+
+  <script>
+    const toggle_btn = document.querySelector('#checkbox');
+
+    toggle_btn.addEventListener('change', ()=>{
+      if(toggle_btn.checked){
+        console.log("light")
+        document.body.classList.add('dark-mode');
+      }else{
+        console.log("dark")
+        document.body.classList.remove('dark-mode');
+      }
+    })
+    
+  </script>
+  <script src="./scriptSkill.js"></script>
+  <script src="./script3d.js"></script>
+</body>
+</html>
